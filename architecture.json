@@ -1,0 +1,77 @@
+{
+  "book_id": "modernist-american-epistolary-technological-anxiety",
+  "title": "The Silence of a Vacuum Chamber",
+  "tagline": "In a city connected by wires, a man receives a letter that makes him listen to the hollow hum of what has been lost.",
+  "target_words": 67524,
+  "actual_words": 67524,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "Technological Haunting",
+    "Epistolary Intimacy",
+    "Sensory Decay",
+    "Ancestral Echoes"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "The Blue Light of Dying Things",
+      "words": 5627
+    },
+    {
+      "ch": 2,
+      "title": "A Tooth in a Failing Gum",
+      "words": 5627
+    },
+    {
+      "ch": 3,
+      "title": "The Water is Wide",
+      "words": 5627
+    },
+    {
+      "ch": 4,
+      "title": "A Cold, Sharp Rectangle",
+      "words": 5627
+    },
+    {
+      "ch": 5,
+      "title": "The Silence of a Vacuum",
+      "words": 5627
+    },
+    {
+      "ch": 6,
+      "title": "A Lullaby for Old Bones",
+      "words": 5627
+    },
+    {
+      "ch": 7,
+      "title": "A Sterile, Swallowing Glare",
+      "words": 5627
+    },
+    {
+      "ch": 8,
+      "title": "A Cell With an Engine",
+      "words": 5627
+    },
+    {
+      "ch": 9,
+      "title": "The Hollow Where Hum Had Been",
+      "words": 5627
+    },
+    {
+      "ch": 10,
+      "title": "The Grooves of Old Patterns",
+      "words": 5627
+    },
+    {
+      "ch": 11,
+      "title": "The Silence of a Vacuum Chamber",
+      "words": 5627
+    },
+    {
+      "ch": 12,
+      "title": "The City Exhales",
+      "words": 5627
+    }
+  ]
+}
